@@ -1,0 +1,57 @@
+<----------------------------------------------->
+
+		A Plugin by Yohann
+		version 10.00
+
+
+<---------- Starting Diablo II Plugin ---------->
+
+
+* PlugY is called from D2gfx.dll
+
+***** Load D2 Libraries *****
+SmackW32.dll loaded successfully at: 10000000
+D2Common.dll loaded successfully at: 6FD50000
+ijl11.dll loaded successfully at: 60000000
+D2Gdi.dll loaded successfully at: 6F870000
+D2Win.dll loaded successfully at: 6F8E0000
+D2sound.dll loaded successfully at: 6F9B0000
+D2Launch.dll loaded successfully at: 6FA40000
+D2gfx.dll loaded successfully at: 6FA80000
+D2Game.dll loaded successfully at: 02160000
+D2Client.dll loaded successfully at: 6FAB0000
+D2Net.dll loaded successfully at: 020E0000
+D2Lang.dll loaded successfully at: 00280000
+D2CMP.dll loaded successfully at: 6FE10000
+Bnclient.dll loaded successfully at: 6FF20000
+Fog.dll loaded successfully at: 6FF50000
+Storm.dll loaded successfully at: 6FBF0000
+
+
+***** Get dll versions *****
+version of D2Common.dll	1.13
+version of D2Gdi.dll	1.13
+version of D2Win.dll	1.13
+version of D2Launch.dll	1.13
+version of D2gfx.dll	1.13
+version of D2Client.dll	1.13
+version of D2Net.dll	1.13
+version of D2Lang.dll	1.13
+version of D2Game.dll	1.13
+version of D2CMP.dll	1.13
+version of Fog.dll	1.13
+version of Storm.dll	1.13
+
+
+***** PARAMETERS *****
+
+Can't open parameters files: Default values used.
+
+
+
+***** ENDING DIABLO II *****
+
+***** Free custom libraries *****
+***** Free Libraries *****
+
+
